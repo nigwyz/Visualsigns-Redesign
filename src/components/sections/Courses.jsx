@@ -6,7 +6,7 @@ import "../styles/courses.css";
 import { ArrowRight, BookOpen } from "lucide-react";
 
 import { COURSES, STEPS, ICON_MAP } from "../../data/data";
-import { API_URL } from "../../lib/api";
+import { API_URL, PREVIEW } from "../../lib/api";
 import { useTranslation } from "react-i18next";
 
 // ─── Main ─────────────────────────────────────────────────────────────────
@@ -16,6 +16,7 @@ export default function Courses() {
   const [courses, setCourses] = useState(COURSES);
 
   useEffect(() => {
+    if (PREVIEW) return;
     let cancelled = false;
     fetch(`${API_URL}/courses`)
       .then((res) => res.json())

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import { API_URL } from "../../lib/api";
+import { API_URL, PREVIEW } from "../../lib/api";
 import { readPathFromUrl, readStoredPath } from "../redesign/pathData";
 
 const FALLBACK_CATEGORIES = ["languages", "trainings", "workshops", "baking"];
@@ -45,6 +45,7 @@ export default function RegisterInterest() {
   const [showSuccess, setShowSuccess] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
+  const [previewNotice, setPreviewNotice] = useState(false);
 
   // Prefill from the "Choose your path" selection (hero cards + format/language).
   useEffect(() => {
@@ -96,6 +97,7 @@ export default function RegisterInterest() {
     });
 
   useEffect(() => {
+    if (PREVIEW) return;
     let cancelled = false;
     (async () => {
       try {
@@ -176,6 +178,11 @@ export default function RegisterInterest() {
     setErrors(newErrors);
     if (Object.keys(newErrors).length > 0) return;
 
+    if (PREVIEW) {
+      setPreviewNotice(true);
+      return;
+    }
+
     setSubmitting(true);
     setSubmitError("");
 
@@ -251,6 +258,12 @@ export default function RegisterInterest() {
             {t("register.subtitle")}
           </p>
         </div>
+
+        {PREVIEW ? (
+          <div className="mb-4 rounded-xl border border-[#25b2e3]/40 bg-[#e9f7fd] px-4 py-3 text-[13px] leading-relaxed text-[#0a6f95]">
+            {t("register.previewBanner")}
+          </div>
+        ) : null}
 
         <form
           onSubmit={handleSubmit}
@@ -488,6 +501,12 @@ export default function RegisterInterest() {
               </svg>
             )}
           </button>
+
+          {previewNotice ? (
+            <p className="mt-4 rounded-xl border border-[#25b2e3]/40 bg-[#e9f7fd] px-4 py-3 text-center text-[13px] font-medium text-[#0a6f95]">
+              {t("register.previewNotice")}
+            </p>
+          ) : null}
         </form>
 
         <p className="text-center text-[12.5px] text-[#94A3B8] mt-[18px]">

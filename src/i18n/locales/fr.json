@@ -235,7 +235,9 @@
     "success": "Merci ! Nous vous contacterons très bientôt.",
     "successSub": "Votre destination pour réaliser votre vision",
     "optional": "(facultatif)",
-    "footnote": "Nous n'utiliserons vos informations que pour vous inscrire à la formation."
+    "footnote": "Nous n'utiliserons vos informations que pour vous inscrire à la formation.",
+    "previewBanner": "Aperçu de design — ce formulaire n'est pas connecté au système de l'académie.",
+    "previewNotice": "Aperçu uniquement — rien n'a été envoyé."
   },
   "courseModes": {
     "vipTitle": "Mode VIP Privé",

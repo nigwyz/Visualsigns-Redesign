@@ -12,10 +12,8 @@ function HomePage() {
       <Helmet>
         <title>VisualSigns Academy — Languages, Professional Training & Workshops</title>
         <meta name="description" content="VisualSigns Academy offers professional language courses (English, French, Arabic), professional trainings, and creative workshops. Learn online or in-person with expert instructors." />
-        <link rel="canonical" href="https://visualsignsacademy.com/" />
         <meta property="og:title" content="VisualSigns Academy — Languages, Professional Training & Workshops" />
         <meta property="og:description" content="Professional language courses, trainings, and workshops. Learn online or in-person with expert instructors." />
-        <meta property="og:url" content="https://visualsignsacademy.com/" />
         <meta property="og:type" content="website" />
       </Helmet>
       <BrandHeader />

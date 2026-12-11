@@ -235,7 +235,9 @@
     "success": "Thank you! We will contact you very soon.",
     "successSub": "Your destination to realise your vision",
     "optional": "(optional)",
-    "footnote": "We'll only use your details to get you set up for training."
+    "footnote": "We'll only use your details to get you set up for training.",
+    "previewBanner": "Design preview — this form is not connected to the live academy system.",
+    "previewNotice": "Preview only — nothing was submitted."
   },
   "courseModes": {
     "vipTitle": "VIP Private Mode",

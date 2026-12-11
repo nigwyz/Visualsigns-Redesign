@@ -1,16 +1,35 @@
-# React + Vite
+# Visualsigns Redesign — preview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A standalone, static design preview of the VisualSigns Academy redesign. It is
+**not** connected to the production site, API, or database.
 
-Currently, two official plugins are available:
+## Local
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+Opens at <http://localhost:5173/>.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Preview behavior
 
-## Expanding the ESLint configuration
+- Course data comes from bundled fallback data (`src/data/data.js`).
+- Registration form is UI-only: it validates, but does not submit anywhere.
+- No requests are made to `visualsignsacademy.com` or its API.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Deploy
+
+Pushed to `main` → GitHub Actions builds and deploys to GitHub Pages:
+
+**https://nigwyz.github.io/Visualsigns-Redesign/**
+
+Build command: `GITHUB_PAGES=true npm run build`.
+
+## Structure
+
+- `src/components/redesign/` — header, journey hero, audience cards, path picker.
+- `src/i18n/locales/` — EN / FR / AR copy (`journey.*` keys).
+- `src/assets/redesign/` — extracted and optimised design assets.
+- `docs/research/canva/` — source screenshots and reference media.
+- `docs/REDESIGN.md` — build notes and current scope.

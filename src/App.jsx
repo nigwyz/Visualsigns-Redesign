@@ -5,7 +5,6 @@ import "./index.css";
 import BrandHeader from "./components/redesign/BrandHeader.jsx";
 import Footer from "./components/layout/Footer.jsx";
 import Home from "./pages/Home.jsx";
-import Placement from "./pages/Placement.jsx";
 
 function HomePage() {
   return (
@@ -30,7 +29,6 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
-      <Route path="/test" element={<Placement />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

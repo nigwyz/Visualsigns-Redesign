@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
 import logoAcademy from "../../assets/logo-academy.png";
 import { useTranslation } from "react-i18next";
 import { FaBars, FaTimes } from "react-icons/fa";
@@ -50,13 +49,6 @@ export default function Header() {
               <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#44BFE7] transition-all duration-300 group-hover:w-full"></span>
             </a>
           ))}
-          <Link
-            to="/test"
-            className="relative group text-[#44BFE7] font-semibold hover:text-[#0A1628] transition text-sm xl:text-base whitespace-nowrap"
-          >
-            {t("header.placement")}
-            <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-[#44BFE7] transition-all duration-300 group-hover:w-full"></span>
-          </Link>
         </nav>
 
         {/* Desktop CTA */}
@@ -109,13 +101,6 @@ export default function Header() {
             </a>
           ))}
 
-          <Link
-            to="/test"
-            onClick={handleNavClick}
-            className="py-3 px-4 text-[#44BFE7] font-semibold hover:bg-[#F8FAFC] rounded-xl transition-all duration-200 text-base"
-          >
-            {t("header.placement")}
-          </Link>
 
           <button
             onClick={() => {

@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import { useSearchParams } from "react-router-dom";
 import { API_URL } from "../../lib/api";
 import { readPathFromUrl, readStoredPath } from "../redesign/pathData";
 
@@ -25,11 +24,7 @@ const FALLBACK_SUB_COURSES = {
 
 export default function RegisterInterest() {
   const { t } = useTranslation();
-  const [searchParams] = useSearchParams();
-  const placementCode = (searchParams.get("placement") || "").trim().toUpperCase();
 
-  const [placement, setPlacement] = useState(null);
-  const [placementError, setPlacementError] = useState(false);
   const [categories, setCategories] = useState(FALLBACK_CATEGORIES);
   const [subCourses, setSubCourses] = useState(FALLBACK_SUB_COURSES);
   const [categoryLabels, setCategoryLabels] = useState({});
@@ -56,7 +51,6 @@ export default function RegisterInterest() {
     const languageNames = { en: "English", fr: "French", ar: "Arabic" };
 
     const applyPath = (selection) => {
-      if (placementCode) return;
       const audience = selection?.audience;
       if (!audience) return;
 
@@ -80,56 +74,13 @@ export default function RegisterInterest() {
     const listener = (event) => applyPath(event.detail);
     window.addEventListener("vs:path", listener);
     return () => window.removeEventListener("vs:path", listener);
-  }, [placementCode]);
+  }, []);
 
   useEffect(() => {
     if (!showSuccess) return;
     const timer = setTimeout(() => setShowSuccess(false), 4000);
     return () => clearTimeout(timer);
   }, [showSuccess]);
-
-  useEffect(() => {
-    if (!placementCode) return;
-    let cancelled = false;
-
-    (async () => {
-      try {
-        const response = await fetch(
-          `${API_URL}/placement/public/${encodeURIComponent(placementCode)}`,
-        );
-        const payload = await response.json();
-        if (!response.ok || !payload?.success || !payload.data) {
-          throw new Error("placement not found");
-        }
-        if (cancelled) return;
-
-        const result = payload.data;
-        setPlacement(result);
-        setForm((previous) => ({
-          ...previous,
-          fullName: result.name || previous.fullName,
-          phone: result.phone || previous.phone,
-          course: "languages",
-          subCourse: "Languages",
-          comments:
-            previous.comments ||
-            `Placement test: ${result.level} — ${result.course} (${result.code})`,
-        }));
-
-        window.setTimeout(() => {
-          document
-            .getElementById("register")
-            ?.scrollIntoView({ behavior: "smooth", block: "start" });
-        }, 150);
-      } catch {
-        if (!cancelled) setPlacementError(true);
-      }
-    })();
-
-    return () => {
-      cancelled = true;
-    };
-  }, [placementCode]);
 
   const resetForm = () =>
     setForm({
@@ -242,7 +193,6 @@ export default function RegisterInterest() {
           source: form.hearAbout,
           referrer: form.referrer.trim(),
           comments: form.comments.trim(),
-          ...(placement ? { placementCode: placement.code } : {}),
         }),
       });
 
@@ -301,26 +251,6 @@ export default function RegisterInterest() {
             {t("register.subtitle")}
           </p>
         </div>
-
-        {placement ? (
-          <div className="mb-5 rounded-xl border border-[#44BFE7]/40 bg-[#44BFE7]/10 px-4 py-3 text-[13.5px] leading-relaxed text-[#0A1628]">
-            <p>
-              {t("register.placementBanner", {
-                level: placement.level,
-                course: placement.course,
-              })}
-            </p>
-            {placement.registrationId ? (
-              <p className="mt-1 text-[12.5px] text-[#475569]">
-                {t("register.placementRegistered")}
-              </p>
-            ) : null}
-          </div>
-        ) : placementError ? (
-          <div className="mb-5 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-[13.5px] text-red-600">
-            {t("register.placementNotFound")}
-          </div>
-        ) : null}
 
         <form
           onSubmit={handleSubmit}

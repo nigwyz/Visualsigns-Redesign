@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import logoAcademy from "../../assets/logo-academy.png";
@@ -74,12 +73,6 @@ export default function BrandHeader() {
               {link.label}
             </a>
           ))}
-          <Link
-            to="/test"
-            className="relative text-[15px] font-semibold text-[#0a9fd4] after:absolute after:-bottom-1.5 after:left-0 after:h-[2px] after:w-full after:bg-[#25b2e3]"
-          >
-            {t("journey.nav.placement")}
-          </Link>
         </nav>
 
         <div className="flex items-center gap-2 md:gap-3">
@@ -153,13 +146,6 @@ export default function BrandHeader() {
               {link.label}
             </a>
           ))}
-          <Link
-            to="/test"
-            onClick={() => setMenuOpen(false)}
-            className="rounded-xl px-3 py-3.5 text-base font-semibold text-[#0a9fd4] hover:bg-[#f4f8fb]"
-          >
-            {t("journey.nav.placement")}
-          </Link>
         </nav>
 
         <div className="mt-4 flex items-center gap-2">

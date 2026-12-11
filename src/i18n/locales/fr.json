@@ -14,8 +14,7 @@
     "register": "S'inscrire",
     "blog": "Blog",
     "faq": "FAQ",
-    "join": "Rejoindre",
-    "placement": "Test de niveau"
+    "join": "Rejoindre"
   },
   "blog": {
     "section": "Notre Blog",
@@ -236,10 +235,7 @@
     "success": "Merci ! Nous vous contacterons très bientôt.",
     "successSub": "Votre destination pour réaliser votre vision",
     "optional": "(facultatif)",
-    "footnote": "Nous n'utiliserons vos informations que pour vous inscrire à la formation.",
-    "placementBanner": "Prérempli depuis votre résultat : niveau {{level}}, groupe recommandé {{course}}.",
-    "placementRegistered": "Une inscription existe déjà pour ce résultat. Vous pouvez envoyer des modifications si nécessaire.",
-    "placementNotFound": "Nous n'avons pas trouvé ce résultat. Vérifiez le lien ou inscrivez-vous manuellement."
+    "footnote": "Nous n'utiliserons vos informations que pour vous inscrire à la formation."
   },
   "courseModes": {
     "vipTitle": "Mode VIP Privé",
@@ -267,7 +263,6 @@
       "team": "Notre Équipe",
       "about": "À propos",
       "recruitment": "Recrutement",
-      "placement": "Test de Niveau",
       "join": "Rejoignez-nous",
       "language": "Langue"
     },

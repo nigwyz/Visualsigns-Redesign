@@ -37,8 +37,8 @@ VITE_DEV_API_TARGET=https://api.visualsignsacademy.com npm run dev -- --port 517
   Blog, FAQ, CTA and Footer are still the original sections.
 - Full EN / FR / AR with RTL.
 
-`/test` still uses the current placement-test design; restyling it against
-`docs/research/canva` / `ui-new` is the next milestone.
+The placement test has been removed from this redesign: no `/test` route, no
+nav entry, no registration prefill and no placement bundle/assets.
 
 ## Checks
 

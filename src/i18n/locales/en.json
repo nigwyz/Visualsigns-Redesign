@@ -14,8 +14,7 @@
     "register": "Register",
     "blog": "Blog",
     "faq": "FAQ",
-    "join": "Join Now",
-    "placement": "Placement Test"
+    "join": "Join Now"
   },
   "blog": {
     "section": "Our Blog",
@@ -236,10 +235,7 @@
     "success": "Thank you! We will contact you very soon.",
     "successSub": "Your destination to realise your vision",
     "optional": "(optional)",
-    "footnote": "We'll only use your details to get you set up for training.",
-    "placementBanner": "Prefilled from your placement result: level {{level}}, recommended group {{course}}.",
-    "placementRegistered": "A registration already exists for this result. You can submit changes if needed.",
-    "placementNotFound": "We could not find that placement result. Please check the link or register manually."
+    "footnote": "We'll only use your details to get you set up for training."
   },
   "courseModes": {
     "vipTitle": "VIP Private Mode",
@@ -267,7 +263,6 @@
       "team": "Our Team",
       "about": "About",
       "recruitment": "Recruitment",
-      "placement": "Placement Test",
       "join": "Join Now",
       "language": "Language"
     },

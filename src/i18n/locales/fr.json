@@ -1,0 +1,264 @@
+{
+  "footer": {
+    "description": "Votre destination pour réaliser votre vision. Une formation de qualité en anglais, français et informatique, accessible en ligne depuis l’Algérie vers le monde.",
+    "quickLinks": "Liens rapides",
+    "courses": "Nos cours",
+    "contact": "Contactez-nous",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "rights": "Tous droits réservés."
+  },
+  "header": {
+    "home": "Accueil",
+    "courses": "Cours",
+    "register": "S'inscrire",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "join": "Rejoindre",
+    "placement": "Test de niveau"
+  },
+  "blog": {
+    "section": "Notre Blog",
+    "title": "Derniers",
+    "titleAccent": "Articles",
+    "description": "Conseils, guides et actualités de l’équipe VisualSigns — bientôt disponibles !",
+    "readMore": "Lire Plus",
+    "comingSoon": "Bientôt Disponible",
+    "ctaTitle": "Restez",
+    "ctaAccent": "Informé",
+    "ctaDescription": "Soyez les premiers informés lorsque nous publions de nouveaux articles, conseils et actualités de l’académie.",
+    "instagram": "Suivre sur Instagram",
+    "whatsapp": "Rejoindre WhatsApp"
+  },
+  "courses": {
+    "badge": "Nos Cours",
+    "title1": "Ce que vous pouvez",
+    "title2": "Apprendre",
+    "subtitle": "Chez VisualSigns Academy, nous croyons que chacun a une vision et mérite d'atteindre sa destination. Parcourez nos cours et laissez-nous nous occuper du reste.",
+    "process": "Processus",
+    "how1": "Comment ça",
+    "how2": "Fonctionne",
+    "cta": "Commencer maintenant",
+    "steps": [
+      {
+        "title": "Choisir un cours",
+        "desc": "Sélectionnez le programme adapté à vos objectifs."
+      },
+      {
+        "title": "Apprendre en ligne",
+        "desc": "Participez aux cours en direct ou enregistrés."
+      },
+      {
+        "title": "Obtenir un certificat",
+        "desc": "Recevez votre certificat officiel."
+      }
+    ]
+  },
+  "cta": {
+    "badge": "Passez à l'action",
+    "title1": "Votre destination pour",
+    "title2": "réaliser votre vision",
+    "description": "Que vous souhaitiez maîtriser l’anglais, plonger dans l’informatique ou apprendre le français, VisualSigns est votre point de départ. Des formateurs réels. Des résultats réels. VOUS RÉEL.",
+    "enroll": "S'inscrire",
+    "whatsapp": "Discuter sur WhatsApp"
+  },
+  "faq": {
+    "badge": "Des questions ?",
+    "title1": "Questions",
+    "title2": "Fréquentes",
+    "q1": "Comment m'inscrire à une formation ?",
+    "a1": "Cliquez simplement sur le bouton 'Contactez-nous' sur la formation qui vous intéresse et remplissez notre formulaire Google. Nous vous répondrons rapidement !",
+    "q2": "Les formations sont-elles en ligne ou en présentiel ?",
+    "a2": "Nous proposons les deux ! La plupart des formations sont 100% en ligne, mais certaines sont également disponibles en présentiel. Chaque page de formation mentionne clairement le format.",
+    "q3": "Combien coûtent les formations ?",
+    "a3": "Nos formations sont payantes. Les prix varient selon la formation — contactez-nous directement via la page de la formation et nous vous fournirons tous les détails.",
+    "q4": "Est-ce que j'obtiens un certificat à la fin ?",
+    "a4": "Oui ! Chaque étudiant qui termine une formation reçoit un certificat officiel VisualSigns.",
+    "q5": "Quel est le planning des formations ?",
+    "a5": "Les plannings varient selon la formation. Les sessions en direct sont planifiées chaque semaine et les leçons enregistrées sont disponibles à tout moment.",
+    "q6": "Y a-t-il du support si j'ai des questions ?",
+    "a6": "Absolument ! Notre équipe est disponible 24/7 via WhatsApp et e-mail pour vous aider avec tout ce dont vous avez besoin.",
+    "q7": "Puis-je postuler pour un stage après avoir terminé les formations ?",
+    "a7": "Oui ! Après avoir terminé une formation, vous pouvez postuler pour une opportunité de stage via VisualSigns Academy pour acquérir une expérience pratique."
+  },
+  "feedback": {
+    "badge": "Témoignages",
+    "title1": "Ce que les gens pensent de",
+    "title2": "Visual",
+    "title3": "Signs",
+    "description": "Découvrez les avis des étudiants, parents et enseignants qui ont fait confiance à notre plateforme et transformé leur expérience d’apprentissage avec VisualSigns."
+  },
+  "badge": {
+    "ourCourses": "Nos Cours",
+    "process": "Processus",
+    "ourPeople": "Notre Équipe"
+  },
+  "course": {
+    "available": "Disponible",
+    "soon": "Bientôt",
+    "comingSoon": "Bientôt Disponible",
+    "group": "Groupe",
+    "selectMode": "Choisissez VIP ou Groupe pour continuer",
+    "contact": "Nous contacter",
+    "waitlist": "Rejoindre la liste",
+    "opensSoon": "Ouverture bientôt",
+    "registerNow": "S'inscrire maintenant"
+  },
+  "footerContact": {
+    "email": "info@visualsignsacademy.com",
+    "phone": "+213 774 805 709",
+    "location": "Villa 2 (Bt 07), Cité Alliliguia, Boumerdès, Algérie"
+  },
+  "footerQuickLinks": [
+    {
+      "name": "Accueil",
+      "href": "#home"
+    },
+    {
+      "name": "Cours",
+      "href": "#courses"
+    },
+    {
+      "name": "Équipe",
+      "href": "#team"
+    },
+    {
+      "name": "Blog",
+      "href": "#blog"
+    },
+    {
+      "name": "FAQ",
+      "href": "#faq"
+    }
+  ],
+  "blogCategories": [
+    {
+      "id": "all",
+      "label": "Tout"
+    },
+    {
+      "id": "english",
+      "label": "Anglais"
+    },
+    {
+      "id": "french",
+      "label": "Français"
+    },
+    {
+      "id": "tech",
+      "label": "Tech & Informatique"
+    },
+    {
+      "id": "news",
+      "label": "Actualités"
+    }
+  ],
+  "whyPoints": [
+    {
+      "title": "Instructeurs certifiés",
+      "sub": "Locuteurs natifs et certifiés"
+    },
+    {
+      "title": "En direct + Enregistré",
+      "sub": "Participez en live ou regardez plus tard"
+    },
+    {
+      "title": "Certificats officiels",
+      "sub": "Diplômes vérifiés et reconnus"
+    },
+    {
+      "title": "Support 24/7",
+      "sub": "Équipe toujours disponible"
+    }
+  ],
+  "hero": {
+    "titleLine1": "Votre Parcours",
+    "titleLine2a": "Pour",
+    "titleLine2b": "Maîtriser",
+    "titleLine2c": "de",
+    "titleLine2d": "Nouvelles Compétences",
+    "subtitle1": "Apprenez les langues, les formations professionnelles ou les ateliers en ligne ou en présentiel. Choisissez entre les sessions privées VIP ou l'apprentissage en groupe.",
+    "subtitle2": "",
+    "chooseLang": "Choisissez votre langue préférée pour continuer",
+    "startLearning": "Commencez votre parcours",
+    "viewCourses": "Explorer nos cours"
+  },
+  "badges": {
+    "practicalCourses": "Formations 100 % Pratiques",
+    "support": "Suivi Individuel et en Groupe",
+    "certificate": "Certificat Reconnu par l'État",
+    "programs": "Langues, Formations et Ateliers"
+  },
+  "register": {
+    "badge": "Enregistrer votre intérêt",
+    "title": "Commencez Votre Parcours d'Apprentissage",
+    "subtitle": "Notre équipe de support vous contactera sous 24 heures. Sinon, cela signifie que nous avons essayé de vous appeler sans succès , contactez-nous sur WhatsApp ou réinscrivez-vous.",
+    "fullName": "Nom complet",
+    "fullNamePlaceholder": "Votre nom complet",
+    "fullNameRequired": "Le nom complet est requis",
+    "phoneLabel": "Numéro de téléphone (Veuillez vous assurer que ce numéro est associé à WhatsApp)",
+    "phone": "Numéro de téléphone",
+    "phonePlaceholder": "+213 774 805 709",
+    "phoneRequired": "Le numéro de téléphone est requis",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "votre@email.com",
+    "emailInvalid": "Veuillez entrer un e-mail valide",
+    "course": "Quelle formation vous intéresse ?",
+    "courseRequired": "Veuillez sélectionner une formation",
+    "coursePlaceholder": "Sélectionnez une formation...",
+    "trainingCategory": {
+      "languages": "Langues",
+      "trainings": "Formations Professionnelles",
+      "workshops": "Ateliers",
+      "baking": "Pâtisserie & Cuisine"
+    },
+    "subCourse": "Quelle formation précise ?",
+    "subCourseRequired": "Veuillez sélectionner une formation",
+    "subCoursePlaceholder": "Sélectionnez une formation...",
+    "studyMode": "Comment souhaitez-vous étudier ?",
+    "studyModeRequired": "Veuillez sélectionner un mode d'étude",
+    "online": "En ligne",
+    "inPerson": "En présentiel",
+    "both": "Les deux",
+    "hearAbout": "Comment avez-vous entendu parler de nous ?",
+    "hearAboutRequired": "Veuillez sélectionner une option",
+    "hearAboutPlaceholder": "Sélectionnez une option...",
+    "friend": "Un ami ou un membre de ma famille m'en a parlé",
+    "socialMedia": "Je l'ai vu sur les réseaux sociaux",
+    "google": "Je l'ai trouvé sur Google",
+    "teacher": "Un enseignant me l'a recommandé",
+    "other": "Autre",
+    "referrer": "Si quelqu'un vous a recommandé, veuillez écrire son nom",
+    "referrerPlaceholder": "Son nom",
+    "comments": "Des commentaires ou des questions ?",
+    "commentsPlaceholder": "Écrivez tout ce que vous souhaitez que nous sachions...",
+    "submit": "Envoyer mon inscription",
+    "success": "Merci ! Nous vous contacterons très bientôt.",
+    "successSub": "Votre destination pour réaliser votre vision",
+    "optional": "(facultatif)",
+    "footnote": "Nous n'utiliserons vos informations que pour vous inscrire à la formation.",
+    "placementBanner": "Prérempli depuis votre résultat : niveau {{level}}, groupe recommandé {{course}}.",
+    "placementRegistered": "Une inscription existe déjà pour ce résultat. Vous pouvez envoyer des modifications si nécessaire.",
+    "placementNotFound": "Nous n'avons pas trouvé ce résultat. Vérifiez le lien ou inscrivez-vous manuellement."
+  },
+  "courseModes": {
+    "vipTitle": "Mode VIP Privé",
+    "vipDesc": "Apprenez directement avec l’enseignant en session individuelle personnalisée. Progression rapide et attention totale.",
+    "groupTitle": "Mode Groupe",
+    "groupDesc": "Rejoignez un petit groupe d’étudiants et apprenez ensemble dans des sessions interactives en direct.",
+    "vipCta": "Choisir VIP",
+    "groupCta": "Rejoindre Groupe",
+    "vipFeatures": [
+      "Sessions privées avec l’enseignant",
+      "Programme personnalisé",
+      "Progression rapide",
+      "Horaires flexibles"
+    ],
+    "groupFeatures": [
+      "Apprentissage en groupe",
+      "Cours interactifs en direct",
+      "Prix réduit",
+      "Ambiance motivante"
+    ]
+  }
+}

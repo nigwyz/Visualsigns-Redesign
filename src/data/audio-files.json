@@ -1,0 +1,964 @@
+{
+ "en1_a1a": {
+  "intro": "/sites/visualsigns/audio/en1_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a1a_main.mp3"
+ },
+ "en1_a1b": {
+  "intro": "/sites/visualsigns/audio/en1_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a1b_main.mp3"
+ },
+ "en1_a1c": {
+  "intro": "/sites/visualsigns/audio/en1_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a1c_main.mp3"
+ },
+ "en1_a1d": {
+  "intro": "/sites/visualsigns/audio/en1_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a1d_main.mp3"
+ },
+ "en1_a2a": {
+  "intro": "/sites/visualsigns/audio/en1_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a2a_main.mp3"
+ },
+ "en1_a2b": {
+  "intro": "/sites/visualsigns/audio/en1_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a2b_main.mp3"
+ },
+ "en1_a2c": {
+  "intro": "/sites/visualsigns/audio/en1_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a2c_main.mp3"
+ },
+ "en1_a2d": {
+  "intro": "/sites/visualsigns/audio/en1_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_a2d_main.mp3"
+ },
+ "en1_b1a": {
+  "intro": "/sites/visualsigns/audio/en1_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b1a_main.mp3"
+ },
+ "en1_b1b": {
+  "intro": "/sites/visualsigns/audio/en1_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b1b_main.mp3"
+ },
+ "en1_b1c": {
+  "intro": "/sites/visualsigns/audio/en1_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b1c_main.mp3"
+ },
+ "en1_b1d": {
+  "intro": "/sites/visualsigns/audio/en1_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b1d_main.mp3"
+ },
+ "en1_b2a": {
+  "intro": "/sites/visualsigns/audio/en1_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b2a_main.mp3"
+ },
+ "en1_b2b": {
+  "intro": "/sites/visualsigns/audio/en1_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b2b_main.mp3"
+ },
+ "en1_b2c": {
+  "intro": "/sites/visualsigns/audio/en1_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b2c_main.mp3"
+ },
+ "en1_b2d": {
+  "intro": "/sites/visualsigns/audio/en1_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_b2d_main.mp3"
+ },
+ "en1_c1a": {
+  "intro": "/sites/visualsigns/audio/en1_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c1a_main.mp3"
+ },
+ "en1_c1b": {
+  "intro": "/sites/visualsigns/audio/en1_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c1b_main.mp3"
+ },
+ "en1_c1c": {
+  "intro": "/sites/visualsigns/audio/en1_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c1c_main.mp3"
+ },
+ "en1_c1d": {
+  "intro": "/sites/visualsigns/audio/en1_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c1d_main.mp3"
+ },
+ "en1_c2a": {
+  "intro": "/sites/visualsigns/audio/en1_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c2a_main.mp3"
+ },
+ "en1_c2b": {
+  "intro": "/sites/visualsigns/audio/en1_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c2b_main.mp3"
+ },
+ "en1_c2c": {
+  "intro": "/sites/visualsigns/audio/en1_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c2c_main.mp3"
+ },
+ "en1_c2d": {
+  "intro": "/sites/visualsigns/audio/en1_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en1_c2d_main.mp3"
+ },
+ "en2_a1a": {
+  "intro": "/sites/visualsigns/audio/en2_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a1a_main.mp3"
+ },
+ "en2_a1b": {
+  "intro": "/sites/visualsigns/audio/en2_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a1b_main.mp3"
+ },
+ "en2_a1c": {
+  "intro": "/sites/visualsigns/audio/en2_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a1c_main.mp3"
+ },
+ "en2_a1d": {
+  "intro": "/sites/visualsigns/audio/en2_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a1d_main.mp3"
+ },
+ "en2_a2a": {
+  "intro": "/sites/visualsigns/audio/en2_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a2a_main.mp3"
+ },
+ "en2_a2b": {
+  "intro": "/sites/visualsigns/audio/en2_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a2b_main.mp3"
+ },
+ "en2_a2c": {
+  "intro": "/sites/visualsigns/audio/en2_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a2c_main.mp3"
+ },
+ "en2_a2d": {
+  "intro": "/sites/visualsigns/audio/en2_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_a2d_main.mp3"
+ },
+ "en2_b1a": {
+  "intro": "/sites/visualsigns/audio/en2_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b1a_main.mp3"
+ },
+ "en2_b1b": {
+  "intro": "/sites/visualsigns/audio/en2_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b1b_main.mp3"
+ },
+ "en2_b1c": {
+  "intro": "/sites/visualsigns/audio/en2_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b1c_main.mp3"
+ },
+ "en2_b1d": {
+  "intro": "/sites/visualsigns/audio/en2_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b1d_main.mp3"
+ },
+ "en2_b2a": {
+  "intro": "/sites/visualsigns/audio/en2_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b2a_main.mp3"
+ },
+ "en2_b2b": {
+  "intro": "/sites/visualsigns/audio/en2_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b2b_main.mp3"
+ },
+ "en2_b2c": {
+  "intro": "/sites/visualsigns/audio/en2_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b2c_main.mp3"
+ },
+ "en2_b2d": {
+  "intro": "/sites/visualsigns/audio/en2_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_b2d_main.mp3"
+ },
+ "en2_c1a": {
+  "intro": "/sites/visualsigns/audio/en2_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c1a_main.mp3"
+ },
+ "en2_c1b": {
+  "intro": "/sites/visualsigns/audio/en2_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c1b_main.mp3"
+ },
+ "en2_c1c": {
+  "intro": "/sites/visualsigns/audio/en2_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c1c_main.mp3"
+ },
+ "en2_c1d": {
+  "intro": "/sites/visualsigns/audio/en2_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c1d_main.mp3"
+ },
+ "en2_c2a": {
+  "intro": "/sites/visualsigns/audio/en2_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c2a_main.mp3"
+ },
+ "en2_c2b": {
+  "intro": "/sites/visualsigns/audio/en2_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c2b_main.mp3"
+ },
+ "en2_c2c": {
+  "intro": "/sites/visualsigns/audio/en2_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c2c_main.mp3"
+ },
+ "en2_c2d": {
+  "intro": "/sites/visualsigns/audio/en2_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en2_c2d_main.mp3"
+ },
+ "en3_a1a": {
+  "intro": "/sites/visualsigns/audio/en3_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a1a_main.mp3"
+ },
+ "en3_a1b": {
+  "intro": "/sites/visualsigns/audio/en3_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a1b_main.mp3"
+ },
+ "en3_a1c": {
+  "intro": "/sites/visualsigns/audio/en3_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a1c_main.mp3"
+ },
+ "en3_a1d": {
+  "intro": "/sites/visualsigns/audio/en3_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a1d_main.mp3"
+ },
+ "en3_a2a": {
+  "intro": "/sites/visualsigns/audio/en3_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a2a_main.mp3"
+ },
+ "en3_a2b": {
+  "intro": "/sites/visualsigns/audio/en3_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a2b_main.mp3"
+ },
+ "en3_a2c": {
+  "intro": "/sites/visualsigns/audio/en3_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a2c_main.mp3"
+ },
+ "en3_a2d": {
+  "intro": "/sites/visualsigns/audio/en3_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_a2d_main.mp3"
+ },
+ "en3_b1a": {
+  "intro": "/sites/visualsigns/audio/en3_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b1a_main.mp3"
+ },
+ "en3_b1b": {
+  "intro": "/sites/visualsigns/audio/en3_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b1b_main.mp3"
+ },
+ "en3_b1c": {
+  "intro": "/sites/visualsigns/audio/en3_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b1c_main.mp3"
+ },
+ "en3_b1d": {
+  "intro": "/sites/visualsigns/audio/en3_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b1d_main.mp3"
+ },
+ "en3_b2a": {
+  "intro": "/sites/visualsigns/audio/en3_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b2a_main.mp3"
+ },
+ "en3_b2b": {
+  "intro": "/sites/visualsigns/audio/en3_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b2b_main.mp3"
+ },
+ "en3_b2c": {
+  "intro": "/sites/visualsigns/audio/en3_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b2c_main.mp3"
+ },
+ "en3_b2d": {
+  "intro": "/sites/visualsigns/audio/en3_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_b2d_main.mp3"
+ },
+ "en3_c1a": {
+  "intro": "/sites/visualsigns/audio/en3_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c1a_main.mp3"
+ },
+ "en3_c1b": {
+  "intro": "/sites/visualsigns/audio/en3_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c1b_main.mp3"
+ },
+ "en3_c1c": {
+  "intro": "/sites/visualsigns/audio/en3_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c1c_main.mp3"
+ },
+ "en3_c1d": {
+  "intro": "/sites/visualsigns/audio/en3_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c1d_main.mp3"
+ },
+ "en3_c2a": {
+  "intro": "/sites/visualsigns/audio/en3_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c2a_main.mp3"
+ },
+ "en3_c2b": {
+  "intro": "/sites/visualsigns/audio/en3_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c2b_main.mp3"
+ },
+ "en3_c2c": {
+  "intro": "/sites/visualsigns/audio/en3_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c2c_main.mp3"
+ },
+ "en3_c2d": {
+  "intro": "/sites/visualsigns/audio/en3_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en3_c2d_main.mp3"
+ },
+ "en4_a1a": {
+  "intro": "/sites/visualsigns/audio/en4_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a1a_main.mp3"
+ },
+ "en4_a1b": {
+  "intro": "/sites/visualsigns/audio/en4_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a1b_main.mp3"
+ },
+ "en4_a1c": {
+  "intro": "/sites/visualsigns/audio/en4_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a1c_main.mp3"
+ },
+ "en4_a1d": {
+  "intro": "/sites/visualsigns/audio/en4_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a1d_main.mp3"
+ },
+ "en4_a2a": {
+  "intro": "/sites/visualsigns/audio/en4_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a2a_main.mp3"
+ },
+ "en4_a2b": {
+  "intro": "/sites/visualsigns/audio/en4_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a2b_main.mp3"
+ },
+ "en4_a2c": {
+  "intro": "/sites/visualsigns/audio/en4_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a2c_main.mp3"
+ },
+ "en4_a2d": {
+  "intro": "/sites/visualsigns/audio/en4_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_a2d_main.mp3"
+ },
+ "en4_b1a": {
+  "intro": "/sites/visualsigns/audio/en4_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b1a_main.mp3"
+ },
+ "en4_b1b": {
+  "intro": "/sites/visualsigns/audio/en4_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b1b_main.mp3"
+ },
+ "en4_b1c": {
+  "intro": "/sites/visualsigns/audio/en4_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b1c_main.mp3"
+ },
+ "en4_b1d": {
+  "intro": "/sites/visualsigns/audio/en4_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b1d_main.mp3"
+ },
+ "en4_b2a": {
+  "intro": "/sites/visualsigns/audio/en4_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b2a_main.mp3"
+ },
+ "en4_b2b": {
+  "intro": "/sites/visualsigns/audio/en4_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b2b_main.mp3"
+ },
+ "en4_b2c": {
+  "intro": "/sites/visualsigns/audio/en4_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b2c_main.mp3"
+ },
+ "en4_b2d": {
+  "intro": "/sites/visualsigns/audio/en4_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_b2d_main.mp3"
+ },
+ "en4_c1a": {
+  "intro": "/sites/visualsigns/audio/en4_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c1a_main.mp3"
+ },
+ "en4_c1b": {
+  "intro": "/sites/visualsigns/audio/en4_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c1b_main.mp3"
+ },
+ "en4_c1c": {
+  "intro": "/sites/visualsigns/audio/en4_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c1c_main.mp3"
+ },
+ "en4_c1d": {
+  "intro": "/sites/visualsigns/audio/en4_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c1d_main.mp3"
+ },
+ "en4_c2a": {
+  "intro": "/sites/visualsigns/audio/en4_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c2a_main.mp3"
+ },
+ "en4_c2b": {
+  "intro": "/sites/visualsigns/audio/en4_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c2b_main.mp3"
+ },
+ "en4_c2c": {
+  "intro": "/sites/visualsigns/audio/en4_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c2c_main.mp3"
+ },
+ "en4_c2d": {
+  "intro": "/sites/visualsigns/audio/en4_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en4_c2d_main.mp3"
+ },
+ "en5_a1a": {
+  "intro": "/sites/visualsigns/audio/en5_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a1a_main.mp3"
+ },
+ "en5_a1b": {
+  "intro": "/sites/visualsigns/audio/en5_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a1b_main.mp3"
+ },
+ "en5_a1c": {
+  "intro": "/sites/visualsigns/audio/en5_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a1c_main.mp3"
+ },
+ "en5_a1d": {
+  "intro": "/sites/visualsigns/audio/en5_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a1d_main.mp3"
+ },
+ "en5_a2a": {
+  "intro": "/sites/visualsigns/audio/en5_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a2a_main.mp3"
+ },
+ "en5_a2b": {
+  "intro": "/sites/visualsigns/audio/en5_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a2b_main.mp3"
+ },
+ "en5_a2c": {
+  "intro": "/sites/visualsigns/audio/en5_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a2c_main.mp3"
+ },
+ "en5_a2d": {
+  "intro": "/sites/visualsigns/audio/en5_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_a2d_main.mp3"
+ },
+ "en5_b1a": {
+  "intro": "/sites/visualsigns/audio/en5_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b1a_main.mp3"
+ },
+ "en5_b1b": {
+  "intro": "/sites/visualsigns/audio/en5_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b1b_main.mp3"
+ },
+ "en5_b1c": {
+  "intro": "/sites/visualsigns/audio/en5_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b1c_main.mp3"
+ },
+ "en5_b1d": {
+  "intro": "/sites/visualsigns/audio/en5_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b1d_main.mp3"
+ },
+ "en5_b2a": {
+  "intro": "/sites/visualsigns/audio/en5_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b2a_main.mp3"
+ },
+ "en5_b2b": {
+  "intro": "/sites/visualsigns/audio/en5_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b2b_main.mp3"
+ },
+ "en5_b2c": {
+  "intro": "/sites/visualsigns/audio/en5_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b2c_main.mp3"
+ },
+ "en5_b2d": {
+  "intro": "/sites/visualsigns/audio/en5_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_b2d_main.mp3"
+ },
+ "en5_c1a": {
+  "intro": "/sites/visualsigns/audio/en5_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c1a_main.mp3"
+ },
+ "en5_c1b": {
+  "intro": "/sites/visualsigns/audio/en5_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c1b_main.mp3"
+ },
+ "en5_c1c": {
+  "intro": "/sites/visualsigns/audio/en5_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c1c_main.mp3"
+ },
+ "en5_c1d": {
+  "intro": "/sites/visualsigns/audio/en5_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c1d_main.mp3"
+ },
+ "en5_c2a": {
+  "intro": "/sites/visualsigns/audio/en5_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c2a_main.mp3"
+ },
+ "en5_c2b": {
+  "intro": "/sites/visualsigns/audio/en5_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c2b_main.mp3"
+ },
+ "en5_c2c": {
+  "intro": "/sites/visualsigns/audio/en5_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c2c_main.mp3"
+ },
+ "en5_c2d": {
+  "intro": "/sites/visualsigns/audio/en5_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/en5_c2d_main.mp3"
+ },
+ "fr1_a1a": {
+  "intro": "/sites/visualsigns/audio/fr1_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a1a_main.mp3"
+ },
+ "fr1_a1b": {
+  "intro": "/sites/visualsigns/audio/fr1_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a1b_main.mp3"
+ },
+ "fr1_a1c": {
+  "intro": "/sites/visualsigns/audio/fr1_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a1c_main.mp3"
+ },
+ "fr1_a1d": {
+  "intro": "/sites/visualsigns/audio/fr1_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a1d_main.mp3"
+ },
+ "fr1_a2a": {
+  "intro": "/sites/visualsigns/audio/fr1_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a2a_main.mp3"
+ },
+ "fr1_a2b": {
+  "intro": "/sites/visualsigns/audio/fr1_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a2b_main.mp3"
+ },
+ "fr1_a2c": {
+  "intro": "/sites/visualsigns/audio/fr1_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a2c_main.mp3"
+ },
+ "fr1_a2d": {
+  "intro": "/sites/visualsigns/audio/fr1_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_a2d_main.mp3"
+ },
+ "fr1_b1a": {
+  "intro": "/sites/visualsigns/audio/fr1_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b1a_main.mp3"
+ },
+ "fr1_b1b": {
+  "intro": "/sites/visualsigns/audio/fr1_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b1b_main.mp3"
+ },
+ "fr1_b1c": {
+  "intro": "/sites/visualsigns/audio/fr1_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b1c_main.mp3"
+ },
+ "fr1_b1d": {
+  "intro": "/sites/visualsigns/audio/fr1_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b1d_main.mp3"
+ },
+ "fr1_b2a": {
+  "intro": "/sites/visualsigns/audio/fr1_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b2a_main.mp3"
+ },
+ "fr1_b2b": {
+  "intro": "/sites/visualsigns/audio/fr1_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b2b_main.mp3"
+ },
+ "fr1_b2c": {
+  "intro": "/sites/visualsigns/audio/fr1_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b2c_main.mp3"
+ },
+ "fr1_b2d": {
+  "intro": "/sites/visualsigns/audio/fr1_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_b2d_main.mp3"
+ },
+ "fr1_c1a": {
+  "intro": "/sites/visualsigns/audio/fr1_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c1a_main.mp3"
+ },
+ "fr1_c1b": {
+  "intro": "/sites/visualsigns/audio/fr1_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c1b_main.mp3"
+ },
+ "fr1_c1c": {
+  "intro": "/sites/visualsigns/audio/fr1_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c1c_main.mp3"
+ },
+ "fr1_c1d": {
+  "intro": "/sites/visualsigns/audio/fr1_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c1d_main.mp3"
+ },
+ "fr1_c2a": {
+  "intro": "/sites/visualsigns/audio/fr1_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c2a_main.mp3"
+ },
+ "fr1_c2b": {
+  "intro": "/sites/visualsigns/audio/fr1_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c2b_main.mp3"
+ },
+ "fr1_c2c": {
+  "intro": "/sites/visualsigns/audio/fr1_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c2c_main.mp3"
+ },
+ "fr1_c2d": {
+  "intro": "/sites/visualsigns/audio/fr1_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr1_c2d_main.mp3"
+ },
+ "fr2_a1a": {
+  "intro": "/sites/visualsigns/audio/fr2_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a1a_main.mp3"
+ },
+ "fr2_a1b": {
+  "intro": "/sites/visualsigns/audio/fr2_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a1b_main.mp3"
+ },
+ "fr2_a1c": {
+  "intro": "/sites/visualsigns/audio/fr2_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a1c_main.mp3"
+ },
+ "fr2_a1d": {
+  "intro": "/sites/visualsigns/audio/fr2_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a1d_main.mp3"
+ },
+ "fr2_a2a": {
+  "intro": "/sites/visualsigns/audio/fr2_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a2a_main.mp3"
+ },
+ "fr2_a2b": {
+  "intro": "/sites/visualsigns/audio/fr2_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a2b_main.mp3"
+ },
+ "fr2_a2c": {
+  "intro": "/sites/visualsigns/audio/fr2_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a2c_main.mp3"
+ },
+ "fr2_a2d": {
+  "intro": "/sites/visualsigns/audio/fr2_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_a2d_main.mp3"
+ },
+ "fr2_b1a": {
+  "intro": "/sites/visualsigns/audio/fr2_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b1a_main.mp3"
+ },
+ "fr2_b1b": {
+  "intro": "/sites/visualsigns/audio/fr2_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b1b_main.mp3"
+ },
+ "fr2_b1c": {
+  "intro": "/sites/visualsigns/audio/fr2_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b1c_main.mp3"
+ },
+ "fr2_b1d": {
+  "intro": "/sites/visualsigns/audio/fr2_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b1d_main.mp3"
+ },
+ "fr2_b2a": {
+  "intro": "/sites/visualsigns/audio/fr2_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b2a_main.mp3"
+ },
+ "fr2_b2b": {
+  "intro": "/sites/visualsigns/audio/fr2_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b2b_main.mp3"
+ },
+ "fr2_b2c": {
+  "intro": "/sites/visualsigns/audio/fr2_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b2c_main.mp3"
+ },
+ "fr2_b2d": {
+  "intro": "/sites/visualsigns/audio/fr2_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_b2d_main.mp3"
+ },
+ "fr2_c1a": {
+  "intro": "/sites/visualsigns/audio/fr2_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c1a_main.mp3"
+ },
+ "fr2_c1b": {
+  "intro": "/sites/visualsigns/audio/fr2_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c1b_main.mp3"
+ },
+ "fr2_c1c": {
+  "intro": "/sites/visualsigns/audio/fr2_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c1c_main.mp3"
+ },
+ "fr2_c1d": {
+  "intro": "/sites/visualsigns/audio/fr2_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c1d_main.mp3"
+ },
+ "fr2_c2a": {
+  "intro": "/sites/visualsigns/audio/fr2_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c2a_main.mp3"
+ },
+ "fr2_c2b": {
+  "intro": "/sites/visualsigns/audio/fr2_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c2b_main.mp3"
+ },
+ "fr2_c2c": {
+  "intro": "/sites/visualsigns/audio/fr2_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c2c_main.mp3"
+ },
+ "fr2_c2d": {
+  "intro": "/sites/visualsigns/audio/fr2_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr2_c2d_main.mp3"
+ },
+ "fr3_a1a": {
+  "intro": "/sites/visualsigns/audio/fr3_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a1a_main.mp3"
+ },
+ "fr3_a1b": {
+  "intro": "/sites/visualsigns/audio/fr3_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a1b_main.mp3"
+ },
+ "fr3_a1c": {
+  "intro": "/sites/visualsigns/audio/fr3_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a1c_main.mp3"
+ },
+ "fr3_a1d": {
+  "intro": "/sites/visualsigns/audio/fr3_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a1d_main.mp3"
+ },
+ "fr3_a2a": {
+  "intro": "/sites/visualsigns/audio/fr3_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a2a_main.mp3"
+ },
+ "fr3_a2b": {
+  "intro": "/sites/visualsigns/audio/fr3_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a2b_main.mp3"
+ },
+ "fr3_a2c": {
+  "intro": "/sites/visualsigns/audio/fr3_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a2c_main.mp3"
+ },
+ "fr3_a2d": {
+  "intro": "/sites/visualsigns/audio/fr3_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_a2d_main.mp3"
+ },
+ "fr3_b1a": {
+  "intro": "/sites/visualsigns/audio/fr3_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b1a_main.mp3"
+ },
+ "fr3_b1b": {
+  "intro": "/sites/visualsigns/audio/fr3_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b1b_main.mp3"
+ },
+ "fr3_b1c": {
+  "intro": "/sites/visualsigns/audio/fr3_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b1c_main.mp3"
+ },
+ "fr3_b1d": {
+  "intro": "/sites/visualsigns/audio/fr3_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b1d_main.mp3"
+ },
+ "fr3_b2a": {
+  "intro": "/sites/visualsigns/audio/fr3_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b2a_main.mp3"
+ },
+ "fr3_b2b": {
+  "intro": "/sites/visualsigns/audio/fr3_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b2b_main.mp3"
+ },
+ "fr3_b2c": {
+  "intro": "/sites/visualsigns/audio/fr3_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b2c_main.mp3"
+ },
+ "fr3_b2d": {
+  "intro": "/sites/visualsigns/audio/fr3_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_b2d_main.mp3"
+ },
+ "fr3_c1a": {
+  "intro": "/sites/visualsigns/audio/fr3_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c1a_main.mp3"
+ },
+ "fr3_c1b": {
+  "intro": "/sites/visualsigns/audio/fr3_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c1b_main.mp3"
+ },
+ "fr3_c1c": {
+  "intro": "/sites/visualsigns/audio/fr3_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c1c_main.mp3"
+ },
+ "fr3_c1d": {
+  "intro": "/sites/visualsigns/audio/fr3_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c1d_main.mp3"
+ },
+ "fr3_c2a": {
+  "intro": "/sites/visualsigns/audio/fr3_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c2a_main.mp3"
+ },
+ "fr3_c2b": {
+  "intro": "/sites/visualsigns/audio/fr3_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c2b_main.mp3"
+ },
+ "fr3_c2c": {
+  "intro": "/sites/visualsigns/audio/fr3_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c2c_main.mp3"
+ },
+ "fr3_c2d": {
+  "intro": "/sites/visualsigns/audio/fr3_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr3_c2d_main.mp3"
+ },
+ "fr4_a1a": {
+  "intro": "/sites/visualsigns/audio/fr4_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a1a_main.mp3"
+ },
+ "fr4_a1b": {
+  "intro": "/sites/visualsigns/audio/fr4_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a1b_main.mp3"
+ },
+ "fr4_a1c": {
+  "intro": "/sites/visualsigns/audio/fr4_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a1c_main.mp3"
+ },
+ "fr4_a1d": {
+  "intro": "/sites/visualsigns/audio/fr4_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a1d_main.mp3"
+ },
+ "fr4_a2a": {
+  "intro": "/sites/visualsigns/audio/fr4_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a2a_main.mp3"
+ },
+ "fr4_a2b": {
+  "intro": "/sites/visualsigns/audio/fr4_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a2b_main.mp3"
+ },
+ "fr4_a2c": {
+  "intro": "/sites/visualsigns/audio/fr4_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a2c_main.mp3"
+ },
+ "fr4_a2d": {
+  "intro": "/sites/visualsigns/audio/fr4_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_a2d_main.mp3"
+ },
+ "fr4_b1a": {
+  "intro": "/sites/visualsigns/audio/fr4_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b1a_main.mp3"
+ },
+ "fr4_b1b": {
+  "intro": "/sites/visualsigns/audio/fr4_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b1b_main.mp3"
+ },
+ "fr4_b1c": {
+  "intro": "/sites/visualsigns/audio/fr4_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b1c_main.mp3"
+ },
+ "fr4_b1d": {
+  "intro": "/sites/visualsigns/audio/fr4_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b1d_main.mp3"
+ },
+ "fr4_b2a": {
+  "intro": "/sites/visualsigns/audio/fr4_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b2a_main.mp3"
+ },
+ "fr4_b2b": {
+  "intro": "/sites/visualsigns/audio/fr4_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b2b_main.mp3"
+ },
+ "fr4_b2c": {
+  "intro": "/sites/visualsigns/audio/fr4_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b2c_main.mp3"
+ },
+ "fr4_b2d": {
+  "intro": "/sites/visualsigns/audio/fr4_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_b2d_main.mp3"
+ },
+ "fr4_c1a": {
+  "intro": "/sites/visualsigns/audio/fr4_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c1a_main.mp3"
+ },
+ "fr4_c1b": {
+  "intro": "/sites/visualsigns/audio/fr4_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c1b_main.mp3"
+ },
+ "fr4_c1c": {
+  "intro": "/sites/visualsigns/audio/fr4_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c1c_main.mp3"
+ },
+ "fr4_c1d": {
+  "intro": "/sites/visualsigns/audio/fr4_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c1d_main.mp3"
+ },
+ "fr4_c2a": {
+  "intro": "/sites/visualsigns/audio/fr4_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c2a_main.mp3"
+ },
+ "fr4_c2b": {
+  "intro": "/sites/visualsigns/audio/fr4_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c2b_main.mp3"
+ },
+ "fr4_c2c": {
+  "intro": "/sites/visualsigns/audio/fr4_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c2c_main.mp3"
+ },
+ "fr4_c2d": {
+  "intro": "/sites/visualsigns/audio/fr4_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr4_c2d_main.mp3"
+ },
+ "fr5_a1a": {
+  "intro": "/sites/visualsigns/audio/fr5_a1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a1a_main.mp3"
+ },
+ "fr5_a1b": {
+  "intro": "/sites/visualsigns/audio/fr5_a1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a1b_main.mp3"
+ },
+ "fr5_a1c": {
+  "intro": "/sites/visualsigns/audio/fr5_a1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a1c_main.mp3"
+ },
+ "fr5_a1d": {
+  "intro": "/sites/visualsigns/audio/fr5_a1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a1d_main.mp3"
+ },
+ "fr5_a2a": {
+  "intro": "/sites/visualsigns/audio/fr5_a2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a2a_main.mp3"
+ },
+ "fr5_a2b": {
+  "intro": "/sites/visualsigns/audio/fr5_a2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a2b_main.mp3"
+ },
+ "fr5_a2c": {
+  "intro": "/sites/visualsigns/audio/fr5_a2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a2c_main.mp3"
+ },
+ "fr5_a2d": {
+  "intro": "/sites/visualsigns/audio/fr5_a2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_a2d_main.mp3"
+ },
+ "fr5_b1a": {
+  "intro": "/sites/visualsigns/audio/fr5_b1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b1a_main.mp3"
+ },
+ "fr5_b1b": {
+  "intro": "/sites/visualsigns/audio/fr5_b1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b1b_main.mp3"
+ },
+ "fr5_b1c": {
+  "intro": "/sites/visualsigns/audio/fr5_b1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b1c_main.mp3"
+ },
+ "fr5_b1d": {
+  "intro": "/sites/visualsigns/audio/fr5_b1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b1d_main.mp3"
+ },
+ "fr5_b2a": {
+  "intro": "/sites/visualsigns/audio/fr5_b2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b2a_main.mp3"
+ },
+ "fr5_b2b": {
+  "intro": "/sites/visualsigns/audio/fr5_b2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b2b_main.mp3"
+ },
+ "fr5_b2c": {
+  "intro": "/sites/visualsigns/audio/fr5_b2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b2c_main.mp3"
+ },
+ "fr5_b2d": {
+  "intro": "/sites/visualsigns/audio/fr5_b2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_b2d_main.mp3"
+ },
+ "fr5_c1a": {
+  "intro": "/sites/visualsigns/audio/fr5_c1a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c1a_main.mp3"
+ },
+ "fr5_c1b": {
+  "intro": "/sites/visualsigns/audio/fr5_c1b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c1b_main.mp3"
+ },
+ "fr5_c1c": {
+  "intro": "/sites/visualsigns/audio/fr5_c1c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c1c_main.mp3"
+ },
+ "fr5_c1d": {
+  "intro": "/sites/visualsigns/audio/fr5_c1d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c1d_main.mp3"
+ },
+ "fr5_c2a": {
+  "intro": "/sites/visualsigns/audio/fr5_c2a_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c2a_main.mp3"
+ },
+ "fr5_c2b": {
+  "intro": "/sites/visualsigns/audio/fr5_c2b_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c2b_main.mp3"
+ },
+ "fr5_c2c": {
+  "intro": "/sites/visualsigns/audio/fr5_c2c_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c2c_main.mp3"
+ },
+ "fr5_c2d": {
+  "intro": "/sites/visualsigns/audio/fr5_c2d_intro.mp3",
+  "main": "/sites/visualsigns/audio/fr5_c2d_main.mp3"
+ },
+ "again": "/sites/visualsigns/audio/again.mp3",
+ "fr_again": "/sites/visualsigns/audio/again.mp3"
+}

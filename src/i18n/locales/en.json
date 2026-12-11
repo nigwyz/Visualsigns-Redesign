@@ -1,0 +1,264 @@
+{
+  "footer": {
+    "description": "Your destination to realise your vision. Quality education in English, French, and Computer Science online, from Algeria to the world.",
+    "quickLinks": "Quick Links",
+    "courses": "Our Courses",
+    "contact": "Contact Us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "rights": "All rights reserved."
+  },
+  "header": {
+    "home": "Home",
+    "courses": "Courses",
+    "register": "Register",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "join": "Join Now",
+    "placement": "Placement Test"
+  },
+  "blog": {
+    "section": "Our Blog",
+    "title": "Latest",
+    "titleAccent": "Articles",
+    "description": "Tips, guides, and updates from the VisualSigns team — coming very soon!",
+    "readMore": "Read More",
+    "comingSoon": "Coming Soon",
+    "ctaTitle": "Stay",
+    "ctaAccent": "Updated",
+    "ctaDescription": "Be the first to know when we publish new articles, tips, and academy news. Follow us or drop us a message!",
+    "instagram": "Follow on Instagram",
+    "whatsapp": "Join WhatsApp"
+  },
+  "courses": {
+    "badge": "Our Courses",
+    "title1": "What You Can",
+    "title2": "Learn",
+    "subtitle": "At VisualSigns Academy, we believe that everyone has a vision and everyone deserves to reach their destination. Feel free to explore our courses and let us take care of the rest.",
+    "process": "Process",
+    "how1": "How It",
+    "how2": "Works",
+    "cta": "Start Learning Now",
+    "steps": [
+      {
+        "title": "Choose Course",
+        "desc": "Pick the program that fits your goals."
+      },
+      {
+        "title": "Learn Online",
+        "desc": "Join live or recorded classes anytime."
+      },
+      {
+        "title": "Get Certified",
+        "desc": "Receive your official certificate."
+      }
+    ]
+  },
+  "cta": {
+    "badge": "Take the First Step",
+    "title1": "Your destination to",
+    "title2": "realise your vision",
+    "description": "Whether you want to master English, dive into Computer Science, or explore French, VisualSigns is your starting point. Real instructors. Real results. REAL YOU.",
+    "enroll": "Enroll Now",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "faq": {
+    "badge": "Got Questions?",
+    "title1": "Frequently Asked",
+    "title2": "Questions",
+    "q1": "How do I enroll in a course?",
+    "a1": "Simply click the 'Contact Us' button on the course you're interested in and fill out our Google Form. We'll get back to you shortly!",
+    "q2": "Are the courses online or in-person?",
+    "a2": "We offer both! Most courses are 100% online, but some are also available in-person. Each course page mentions the format clearly.",
+    "q3": "How much do the courses cost?",
+    "a3": "Our courses are paid. Pricing varies per course — contact us directly via the course page and we'll provide all the details.",
+    "q4": "Do I get a certificate after finishing?",
+    "a4": "Yes! Every student who completes a course receives an official VisualSigns certificate.",
+    "q5": "What is the course schedule?",
+    "a5": "Schedules vary per course. Live sessions are planned weekly and recorded lessons are available anytime.",
+    "q6": "Is there support if I have questions?",
+    "a6": "Absolutely! Our team is available 24/7 via WhatsApp and email to help you with anything you need.",
+    "q7": "Do I get an internship application after finishing the courses?",
+    "a7": "Yes! After completing a course, you can apply for an internship opportunity through VisualSigns Academy to gain real-world experience."
+  },
+  "feedback": {
+    "badge": "Testimonials",
+    "title1": "What People Think About",
+    "title2": "Visual",
+    "title3": "Signs",
+    "description": "Hear from students, parents, and educators who trusted our platform and transformed their learning experience with VisualSigns."
+  },
+  "badge": {
+    "ourCourses": "Our Courses",
+    "process": "Process",
+    "ourPeople": "Our People"
+  },
+  "course": {
+    "available": "Available",
+    "soon": "Soon",
+    "comingSoon": "Coming Soon",
+    "group": "Group",
+    "selectMode": "Select VIP or Group to continue",
+    "contact": "Contact Us",
+    "waitlist": "Join Waitlist",
+    "opensSoon": "Opens Soon",
+    "registerNow": "Register Now"
+  },
+  "footerContact": {
+    "email": "info@visualsignsacademy.com",
+    "phone": "+213 774 805 709",
+    "location": "Villa 2 (Bt 07), Cité Alliliguia, Boumerdès, Algeria"
+  },
+  "footerQuickLinks": [
+    {
+      "name": "Home",
+      "href": "#home"
+    },
+    {
+      "name": "Courses",
+      "href": "#courses"
+    },
+    {
+      "name": "Team",
+      "href": "#team"
+    },
+    {
+      "name": "Blog",
+      "href": "#blog"
+    },
+    {
+      "name": "FAQ",
+      "href": "#faq"
+    }
+  ],
+  "blogCategories": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "english",
+      "label": "English Tips"
+    },
+    {
+      "id": "french",
+      "label": "French Learning"
+    },
+    {
+      "id": "tech",
+      "label": "Tech & CS"
+    },
+    {
+      "id": "news",
+      "label": "Academy News"
+    }
+  ],
+  "whyPoints": [
+    {
+      "title": "Certified Instructors",
+      "sub": "Native-speaking & industry-certified"
+    },
+    {
+      "title": "Live + Recorded",
+      "sub": "Attend live or rewatch at your pace"
+    },
+    {
+      "title": "Official Certificates",
+      "sub": "Recognised & verifiable credentials"
+    },
+    {
+      "title": "24/7 Support",
+      "sub": "Community & team always available"
+    }
+  ],
+  "hero": {
+    "titleLine1": "Your Journey",
+    "titleLine2a": "To",
+    "titleLine2b": "Master",
+    "titleLine2c": "New",
+    "titleLine2d": "Skills",
+    "subtitle1": "Learn languages, professional trainings, or workshops online or in person. Choose between VIP private sessions or group learning.",
+    "subtitle2": "",
+    "chooseLang": "Choose your preferred language to continue",
+    "startLearning": "Start Your Journey",
+    "viewCourses": "Explore Our Courses"
+  },
+  "badges": {
+    "practicalCourses": "100% Practical Courses",
+    "support": "Individual & Group Support",
+    "certificate": "State-Recognized Certificate",
+    "programs": "Languages, Trainings & Workshops"
+  },
+  "register": {
+    "badge": "Register Your Interest",
+    "title": "Start Your Learning Journey",
+    "subtitle": "Our support team will contact you within 24 hours. If not, it means we called you but couldn't reach you, please contact us on WhatsApp or re-register again.",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your full name",
+    "fullNameRequired": "Full name is required",
+    "phoneLabel": "Phone Number (Please make sure this number has WhatsApp)",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+213 774 805 709",
+    "phoneRequired": "Phone number is required",
+    "email": "Email Address",
+    "emailPlaceholder": "your@email.com",
+    "emailInvalid": "Please enter a valid email",
+    "course": "Which training are you interested in?",
+    "courseRequired": "Please select a training",
+    "coursePlaceholder": "Select a training...",
+    "trainingCategory": {
+      "languages": "Languages",
+      "trainings": "Professional Trainings",
+      "workshops": "Workshops",
+      "baking": "Baking & Pastry"
+    },
+    "subCourse": "Which specific course?",
+    "subCourseRequired": "Please select a course",
+    "subCoursePlaceholder": "Select a course...",
+    "studyMode": "How do you want to study?",
+    "studyModeRequired": "Please select a study mode",
+    "online": "Online",
+    "inPerson": "In Person",
+    "both": "Both",
+    "hearAbout": "How did you hear about us?",
+    "hearAboutRequired": "Please select an option",
+    "hearAboutPlaceholder": "Select an option...",
+    "friend": "A friend or family member told me",
+    "socialMedia": "I saw it on social media",
+    "google": "I found it on Google",
+    "teacher": "A teacher recommended me",
+    "other": "Other",
+    "referrer": "If someone referred you, please write their name",
+    "referrerPlaceholder": "Their name",
+    "comments": "Any comments or questions?",
+    "commentsPlaceholder": "Write anything you'd like us to know...",
+    "submit": "Send my registration",
+    "success": "Thank you! We will contact you very soon.",
+    "successSub": "Your destination to realise your vision",
+    "optional": "(optional)",
+    "footnote": "We'll only use your details to get you set up for training.",
+    "placementBanner": "Prefilled from your placement result: level {{level}}, recommended group {{course}}.",
+    "placementRegistered": "A registration already exists for this result. You can submit changes if needed.",
+    "placementNotFound": "We could not find that placement result. Please check the link or register manually."
+  },
+  "courseModes": {
+    "vipTitle": "VIP Private Mode",
+    "vipDesc": "Learn directly with the instructor in a 1-to-1 personalized session. Fast progress, full attention, and customized learning plan.",
+    "groupTitle": "Group Mode",
+    "groupDesc": "Join a small group of students and learn together in interactive live sessions. Affordable, social, and motivating learning experience.",
+    "vipCta": "Choose VIP",
+    "groupCta": "Join Group",
+    "vipFeatures": [
+      "Private sessions with teacher",
+      "Personal learning plan",
+      "Faster progress",
+      "Flexible schedule"
+    ],
+    "groupFeatures": [
+      "Learn with other students",
+      "Interactive live classes",
+      "Lower price",
+      "Motivating environment"
+    ]
+  }
+}

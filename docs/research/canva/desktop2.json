@@ -1,0 +1,358 @@
+{
+  "out": {
+    "Choose your category": {
+      "text": "Choose your category and start your",
+      "x": 359,
+      "y": 124,
+      "w": 704,
+      "h": 53,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "31.68px",
+      "weight": "700",
+      "color": "rgb(13, 13, 13)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "31px"
+    },
+    "Student": {
+      "text": "Student",
+      "x": 248,
+      "y": 543,
+      "w": 107,
+      "h": 36,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "21.78px",
+      "weight": "700",
+      "color": "rgb(13, 13, 13)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "21px"
+    },
+    "Employee / Professional": {
+      "text": "Employee / Professional",
+      "x": 632,
+      "y": 548,
+      "w": 247,
+      "h": 28,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "16.83px",
+      "weight": "700",
+      "color": "rgb(13, 13, 13)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "16px"
+    },
+    "B2B / Companies": {
+      "text": "B2B / Companies",
+      "x": 1100,
+      "y": 545,
+      "w": 206,
+      "h": 33,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "19.8px",
+      "weight": "700",
+      "color": "rgb(13, 13, 13)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "19px"
+    },
+    "Join Now": {
+      "text": "Join Now",
+      "x": 1244,
+      "y": 29,
+      "w": 76,
+      "h": 23,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "13.5px",
+      "weight": "700",
+      "color": "rgb(246, 246, 246)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "13px"
+    },
+    "Our Training": {
+      "text": "Our Training",
+      "x": 452,
+      "y": 32,
+      "w": 89,
+      "h": 21,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "12.87px",
+      "weight": "400",
+      "color": "rgba(0, 0, 0, 0)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "12px"
+    },
+    "Languages & training": {
+      "text": "Languages & training for study success",
+      "x": 137,
+      "y": 598,
+      "w": 262,
+      "h": 20,
+      "font": "YAEnS2G4JLg_0, auto",
+      "size": "11.88px",
+      "weight": "400",
+      "color": "rgb(13, 13, 13)",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "lh": "11px"
+    }
+  },
+  "imgs": [
+    {
+      "src": "7bbdb277f7cae1ddbf7afefdb70c2d6e.png",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 810
+    },
+    {
+      "src": "182a63a33a56279776ff755ccee4677d.png",
+      "x": 0,
+      "y": 80,
+      "w": 1440,
+      "h": 34
+    },
+    {
+      "src": "d587c4a9b04b48b120537dfa2d1aaba6.png",
+      "x": 882,
+      "y": 47,
+      "w": 131,
+      "h": 17
+    },
+    {
+      "src": "b3ff12cfac0b0c34d10feb1506403540.png",
+      "x": 1120,
+      "y": 0,
+      "w": 131,
+      "h": 64
+    },
+    {
+      "src": "ca9c939532862b337dbdd2f9c5aca21f.png",
+      "x": 1109,
+      "y": 16,
+      "w": 33,
+      "h": 49
+    },
+    {
+      "src": "396634077cd16c0300675d2f5f17bcaf.png",
+      "x": 1207,
+      "y": 0,
+      "w": 163,
+      "h": 64
+    },
+    {
+      "src": "aeef405dd5b6bb8d4a40e95b179522e3.png",
+      "x": 1320,
+      "y": 32,
+      "w": 33,
+      "h": 16
+    },
+    {
+      "src": "81bf7d5791ca49344f09e49dd6a1d580.png",
+      "x": 69,
+      "y": 320,
+      "w": 375,
+      "h": 273
+    },
+    {
+      "src": "87bf78b9c394206c44b64a7ed3dc6d87.png",
+      "x": 102,
+      "y": 224,
+      "w": 293,
+      "h": 321
+    },
+    {
+      "src": "fa600253a983af23e4beab4d9c0209f1.png",
+      "x": 541,
+      "y": 304,
+      "w": 357,
+      "h": 289
+    },
+    {
+      "src": "33017a3d8d34254151a77784e89a186f.png",
+      "x": 589,
+      "y": 255,
+      "w": 277,
+      "h": 289
+    },
+    {
+      "src": "57469aa31ab667d0f32023c6ab14f8e9.png",
+      "x": 882,
+      "y": 127,
+      "w": 520,
+      "h": 481
+    },
+    {
+      "src": "0b67945329b05f687ad274263d9d220f.png",
+      "x": 69,
+      "y": 512,
+      "w": 391,
+      "h": 209
+    },
+    {
+      "src": "7da1060e201a23ff5661dfd46c59ffd8.png",
+      "x": 151,
+      "y": 512,
+      "w": 82,
+      "h": 81
+    },
+    {
+      "src": "8712572cd9e7a274e59c8557498edd63.png",
+      "x": 167,
+      "y": 544,
+      "w": 65,
+      "h": 33
+    },
+    {
+      "src": "3fad1fe610eaee476ae57710c8b9231c.png",
+      "x": 525,
+      "y": 527,
+      "w": 390,
+      "h": 193
+    },
+    {
+      "src": "a188886d67a65f3074c93536cf7ff8ac.png",
+      "x": 556,
+      "y": 527,
+      "w": 82,
+      "h": 65
+    },
+    {
+      "src": "2d8335217a801157431a33462e799513.png",
+      "x": 573,
+      "y": 544,
+      "w": 50,
+      "h": 33
+    },
+    {
+      "src": "4a246b6492f9427688e63e6abbc9409d.png",
+      "x": 963,
+      "y": 512,
+      "w": 407,
+      "h": 209
+    },
+    {
+      "src": "96143e355528ce5c01cb632e87c81be3.png",
+      "x": 1012,
+      "y": 527,
+      "w": 82,
+      "h": 65
+    },
+    {
+      "src": "9efb9dba98b2fd7acc66ea77fe90e8a9.png",
+      "x": 1028,
+      "y": 544,
+      "w": 49,
+      "h": 33
+    },
+    {
+      "src": "a44c50f9a03fa330b2bcc4cb3d0f0a28.png",
+      "x": 84,
+      "y": 16,
+      "w": 198,
+      "h": 58
+    },
+    {
+      "src": "2958e5f788aea778314c8e404f4bd052.png",
+      "x": 114,
+      "y": 613,
+      "w": 180,
+      "h": 81
+    },
+    {
+      "src": "cc7e2c4513c492a52e75cb30b45b9091.png",
+      "x": 293,
+      "y": 613,
+      "w": 180,
+      "h": 81
+    },
+    {
+      "src": "8d03799b25c1c80f21936eb848c2a58e.png",
+      "x": 309,
+      "y": 628,
+      "w": 33,
+      "h": 33
+    },
+    {
+      "src": "281e7c860bc9eab0aa375eb1c3ef40a4.png",
+      "x": 422,
+      "y": 628,
+      "w": 33,
+      "h": 33
+    },
+    {
+      "src": "b428da16dc742388f1a08f92c31860f6.png",
+      "x": 553,
+      "y": 613,
+      "w": 179,
+      "h": 81
+    },
+    {
+      "src": "fa8a6879bec7546251facb24ad2556af.png",
+      "x": 568,
+      "y": 628,
+      "w": 50,
+      "h": 33
+    },
+    {
+      "src": "bb90a560af35f13a4367a65ca7dc8856.png",
+      "x": 732,
+      "y": 613,
+      "w": 179,
+      "h": 81
+    },
+    {
+      "src": "9f107591-e9ee-425d-9269-53092ec63d46",
+      "x": 136,
+      "y": 637,
+      "w": 40,
+      "h": 27
+    },
+    {
+      "src": "8d03799b25c1c80f21936eb848c2a58e.png",
+      "x": 748,
+      "y": 628,
+      "w": 33,
+      "h": 33
+    },
+    {
+      "src": "19823237802b081b1a7a18355a09953f.png",
+      "x": 1031,
+      "y": 611,
+      "w": 277,
+      "h": 81
+    },
+    {
+      "src": "f7177d8f1b3b3fa4b3785f0c9c8d5c32.png",
+      "x": 1064,
+      "y": 626,
+      "w": 65,
+      "h": 49
+    },
+    {
+      "src": "9362cc91819266b14b258dd7a66f4f19.png",
+      "x": 0,
+      "y": 597,
+      "w": 2107,
+      "h": 1186
+    },
+    {
+      "src": "9362cc91819266b14b258dd7a66f4f19.png",
+      "x": 0,
+      "y": 1368,
+      "w": 2107,
+      "h": 1186
+    },
+    {
+      "src": "9362cc91819266b14b258dd7a66f4f19.png",
+      "x": 0,
+      "y": 1385,
+      "w": 2107,
+      "h": 1186
+    }
+  ],
+  "bodyH": 900,
+  "bodyW": 1440
+}

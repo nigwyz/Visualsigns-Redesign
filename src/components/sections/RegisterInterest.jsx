@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router-dom";
 import { API_URL } from "../../lib/api";
+import { readPathFromUrl, readStoredPath } from "../redesign/pathData";
 
 const FALLBACK_CATEGORIES = ["languages", "trainings", "workshops", "baking"];
 
@@ -49,6 +50,37 @@ export default function RegisterInterest() {
   const [showSuccess, setShowSuccess] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
+
+  // Prefill from the "Choose your path" selection (hero cards + format/language).
+  useEffect(() => {
+    const languageNames = { en: "English", fr: "French", ar: "Arabic" };
+
+    const applyPath = (selection) => {
+      if (placementCode) return;
+      const audience = selection?.audience;
+      if (!audience) return;
+
+      const course = audience === "b2b" ? "trainings" : "languages";
+      const subCourse = audience === "b2b" ? "" : "Languages";
+      const studyMode =
+        selection.mode === "inPerson" ? "In Person" : selection.mode === "online" ? "Online" : "";
+      const preferred = languageNames[selection.language];
+
+      setForm((previous) => ({
+        ...previous,
+        course: previous.course || course,
+        subCourse: previous.subCourse || subCourse,
+        studyMode: previous.studyMode || studyMode,
+        comments:
+          previous.comments || (preferred ? `Preferred language: ${preferred}` : ""),
+      }));
+    };
+
+    applyPath({ ...readStoredPath(), ...readPathFromUrl() });
+    const listener = (event) => applyPath(event.detail);
+    window.addEventListener("vs:path", listener);
+    return () => window.removeEventListener("vs:path", listener);
+  }, [placementCode]);
 
   useEffect(() => {
     if (!showSuccess) return;

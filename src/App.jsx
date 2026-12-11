@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { Navigate, Route, Routes } from "react-router-dom";
 import "./App.css";
 import "./index.css";
-import Header from "./components/layout/Header.jsx";
+import BrandHeader from "./components/redesign/BrandHeader.jsx";
 import Footer from "./components/layout/Footer.jsx";
 import Home from "./pages/Home.jsx";
 import Placement from "./pages/Placement.jsx";
@@ -19,7 +19,7 @@ function HomePage() {
         <meta property="og:url" content="https://visualsignsacademy.com/" />
         <meta property="og:type" content="website" />
       </Helmet>
-      <Header />
+      <BrandHeader />
       <Home />
       <Footer />
     </>

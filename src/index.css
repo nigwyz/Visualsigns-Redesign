@@ -6,9 +6,22 @@ html {
   scroll-behavior: smooth;
 }
 
+section[id] {
+  scroll-margin-top: 92px;
+}
+
 html[dir="rtl"] {
   direction: rtl;
   text-align: right;
+}
+
+html[lang="ar"] {
+  --sans: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  --heading: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--sans);
 }
 :root {
   --text-primary: #0A1628;
@@ -27,8 +40,8 @@ html[dir="rtl"] {
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
   --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
 
-  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
-  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 16px/145% var(--sans);

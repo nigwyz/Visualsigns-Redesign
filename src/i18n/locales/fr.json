@@ -260,5 +260,72 @@
       "Prix réduit",
       "Ambiance motivante"
     ]
+  },
+  "journey": {
+    "nav": {
+      "training": "Notre Formation",
+      "team": "Notre Équipe",
+      "about": "À propos",
+      "recruitment": "Recrutement",
+      "placement": "Test de Niveau",
+      "join": "Rejoignez-nous",
+      "language": "Langue"
+    },
+    "kicker": "Votre parcours commence ici",
+    "titleA": "Choisissez votre catégorie et commencez votre",
+    "learning": "parcours d'apprentissage",
+    "or": "ou de",
+    "training": "formation",
+    "titleB": "",
+    "subtitle": "Langues, formations professionnelles et ateliers — en ligne ou en présentiel, avec des formateurs experts en Algérie.",
+    "audiences": {
+      "student": {
+        "title": "Étudiant",
+        "desc": "Langues & formations pour réussir vos études",
+        "chips": {
+          "support": "Réussir vos études",
+          "abroad": "Étudier à l'étranger"
+        }
+      },
+      "professional": {
+        "title": "Employé / Professionnel",
+        "desc": "Langues & compétences pour booster votre carrière",
+        "chips": {
+          "career": "Booster votre carrière",
+          "immigrate": "Travailler & immigrer"
+        }
+      },
+      "b2b": {
+        "title": "B2B / Entreprises",
+        "desc": "Solutions de formation pour équipes & organisations",
+        "chips": {
+          "partner": "Devenir partenaire"
+        }
+      }
+    },
+    "format": {
+      "title": "Format d'apprentissage",
+      "online": "En ligne",
+      "inPerson": "Présentiel"
+    },
+    "languages": {
+      "title": "Langues",
+      "english": "Anglais",
+      "french": "Français",
+      "arabic": "Arabe",
+      "more": "+ Plus"
+    },
+    "continue": "Continuer",
+    "selected": "Sélectionné",
+    "mission": {
+      "kicker": "À propos de VisualSigns",
+      "title": "Notre Mission",
+      "body": "À VisualSigns Academy, notre mission est de rendre l'apprentissage des langues et le développement professionnel accessibles, pratiques et inspirants. Nous comblons les écarts éducatifs et professionnels grâce à des programmes variés et des formations spécialisées adaptés aux besoins des individus et des organisations. Par des approches modernes et des expériences pratiques, nous aidons chaque apprenant à renforcer ses compétences, élargir ses connaissances et réaliser ses ambitions."
+    },
+    "team": {
+      "kicker": "Notre Équipe",
+      "titleA": "Les esprits derrière",
+      "desc": "Une équipe passionnée d'enseignants, de designers et d'experts tech réunis par une mission : rendre une éducation de qualité accessible à chaque apprenant algérien."
+    }
   }
 }
